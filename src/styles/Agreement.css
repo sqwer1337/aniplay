@@ -1,0 +1,33 @@
+.agreement {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1200px;
+    color: #fff;
+    padding: 20px;
+}
+
+.agreement h1 {
+    font-size: 2.14286em;
+    margin-bottom: 20px;
+    font-weight: 400;
+    text-align: start;
+    line-height: 1.2;
+}
+
+.agreement h2 {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #9e9e9e;
+    line-height: calc(1.25 / .875);
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.agreement p {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #9e9e9e;
+    line-height: calc(1.25 / .875);
+    margin-bottom: 15px;
+}

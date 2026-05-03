@@ -1,0 +1,39 @@
+.all-releases-search {
+    position: relative;
+    width: calc(100% - 26px);
+    background-color: #27272a;
+    font-size: .875rem;
+    line-height: calc(1.25/.875);
+    border: 1px solid #ffffff42;
+    height: calc(36px - 8px);
+    border-radius: calc(.5rem - 2px);
+    padding: 4px 12px;
+    color: #ffffff;
+    margin-bottom: 17px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.all-releases-search:focus {
+    outline: none;
+    border: 1px solid #ffffffa4; /* Maintain the original border color */
+}
+
+.error-m {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: calc(.25rem * 8);
+}
+
+.font-semibold {
+    line-height: calc(2/1.5);
+    margin: 0;
+}
+
+.text-muted-foreground {
+    font-size: 16px;
+    font-size: 600;
+    color: oklch(78.6% 0 89.876);
+}
+
